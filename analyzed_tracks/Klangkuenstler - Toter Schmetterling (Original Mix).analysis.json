@@ -1,0 +1,156 @@
+{
+  "file": "C:\\Users\\gaspo\\Documents\\Soulseek Downloads\\complete\\snepgoesmeow\\Hard Techno\\Klangkuenstler - Toter Schmetterling (Original Mix).flac",
+  "file_name": "Klangkuenstler - Toter Schmetterling (Original Mix).flac",
+  "duration": 233.84616780045351,
+  "tempo": 156.60511363636363,
+  "total_beats": 590,
+  "total_bars": 148,
+  "hot_cues": [
+    {
+      "number": 1,
+      "name": "First Beat",
+      "time": 0.0,
+      "bar": 0,
+      "color": "red",
+      "type": "intro",
+      "confidence": 1.0,
+      "description": "Primer beat - inicio absoluto del track"
+    },
+    {
+      "number": 2,
+      "name": "Main Drop",
+      "time": 215.39990929705215,
+      "bar": 559,
+      "color": "green",
+      "type": "drop",
+      "confidence": 0.98,
+      "description": "Drop principal - energia perfecta para mix in"
+    },
+    {
+      "number": 3,
+      "name": "Main Drop",
+      "time": 190.78675736961452,
+      "bar": 495,
+      "color": "green",
+      "type": "drop",
+      "confidence": 0.98,
+      "description": "Drop principal - energia perfecta para mix in"
+    },
+    {
+      "number": 4,
+      "name": "Main Drop",
+      "time": 67.70938775510204,
+      "bar": 175,
+      "color": "green",
+      "type": "drop",
+      "confidence": 0.98,
+      "description": "Drop principal - energia perfecta para mix in"
+    },
+    {
+      "number": 5,
+      "name": "Main Drop",
+      "time": 18.483083900226756,
+      "bar": 47,
+      "color": "green",
+      "type": "drop",
+      "confidence": 0.98,
+      "description": "Drop principal - energia perfecta para mix in"
+    },
+    {
+      "number": 6,
+      "name": "Main Drop",
+      "time": 92.33414965986394,
+      "bar": 239,
+      "color": "green",
+      "type": "drop",
+      "confidence": 0.98,
+      "description": "Drop principal - energia perfecta para mix in"
+    },
+    {
+      "number": 7,
+      "name": "Vocal Break",
+      "time": 128.46439909297052,
+      "beat": 333,
+      "color": "pink",
+      "type": "vocal",
+      "confidence": 0.92,
+      "description": "Vocal a capella - PERFECTO para mix in/out"
+    },
+    {
+      "number": 8,
+      "name": "Outro Zone",
+      "time": 178.87492063492064,
+      "bar": 464,
+      "color": "orange",
+      "type": "outro",
+      "confidence": 0.9,
+      "description": "Ultimos 32 bars - zona segura para mix out"
+    }
+  ],
+  "loops": [
+    {
+      "name": "Main Drop Loop",
+      "start_time": 215.39990929705215,
+      "start_bar": 559,
+      "length_beats": 32,
+      "length_bars": 8,
+      "end_time": 226.9402267573696,
+      "type": "drop_loop"
+    },
+    {
+      "name": "Breakdown Loop",
+      "start_time": 63.86648526077097,
+      "start_bar": 165,
+      "length_beats": 16,
+      "length_bars": 4,
+      "end_time": 70.01977324263038,
+      "type": "breakdown_loop"
+    },
+    {
+      "name": "Second Drop Loop",
+      "start_time": 190.78675736961452,
+      "start_bar": 495,
+      "length_beats": 32,
+      "length_bars": 8,
+      "end_time": 203.09333333333333,
+      "type": "drop_loop"
+    }
+  ],
+  "markers_32bar": [
+    {
+      "number": 1,
+      "time": 0.40634920634920635,
+      "beat": 0,
+      "bar": 0,
+      "name": "32-Bar Marker 1 (Bar 0)"
+    },
+    {
+      "number": 2,
+      "time": 49.63265306122449,
+      "beat": 128,
+      "bar": 32,
+      "name": "32-Bar Marker 2 (Bar 32)"
+    },
+    {
+      "number": 3,
+      "time": 98.87056689342404,
+      "beat": 256,
+      "bar": 64,
+      "name": "32-Bar Marker 3 (Bar 64)"
+    },
+    {
+      "number": 4,
+      "time": 148.09687074829932,
+      "beat": 384,
+      "bar": 96,
+      "name": "32-Bar Marker 4 (Bar 96)"
+    },
+    {
+      "number": 5,
+      "time": 197.33478458049888,
+      "beat": 512,
+      "bar": 128,
+      "name": "32-Bar Marker 5 (Bar 128)"
+    }
+  ]
+}

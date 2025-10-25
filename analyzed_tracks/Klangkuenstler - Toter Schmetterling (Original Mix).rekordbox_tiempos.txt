@@ -1,0 +1,80 @@
+======================================================================
+SUPERANALYZER - HOT CUES ULTRA-PRECISOS
+======================================================================
+
+Track: Klangkuenstler - Toter Schmetterling (Original Mix).flac
+BPM: 156.6
+Duracion: 233.8s (3.9 min)
+
+----------------------------------------------------------------------
+HOT CUES (con scores de confianza):
+----------------------------------------------------------------------
+
+Cue 1: 0:00.00 - First Beat (red)
+          CONFIANZA: [██████████] 100%
+          Primer beat - inicio absoluto del track
+
+Cue 2: 3:35.39 - Main Drop (green)
+          CONFIANZA: [█████████░] 98%
+          Drop principal - energia perfecta para mix in
+
+Cue 3: 3:10.78 - Main Drop (green)
+          CONFIANZA: [█████████░] 98%
+          Drop principal - energia perfecta para mix in
+
+Cue 4: 1:07.70 - Main Drop (green)
+          CONFIANZA: [█████████░] 98%
+          Drop principal - energia perfecta para mix in
+
+Cue 5: 0:18.48 - Main Drop (green)
+          CONFIANZA: [█████████░] 98%
+          Drop principal - energia perfecta para mix in
+
+Cue 6: 1:32.33 - Main Drop (green)
+          CONFIANZA: [█████████░] 98%
+          Drop principal - energia perfecta para mix in
+
+Cue 7: 2:08.46 - Vocal Break (pink)
+          CONFIANZA: [█████████░] 92%
+          Vocal a capella - PERFECTO para mix in/out
+
+Cue 8: 2:58.87 - Outro Zone (orange)
+          CONFIANZA: [█████████░] 90%
+          Ultimos 32 bars - zona segura para mix out
+
+
+----------------------------------------------------------------------
+LOOPS:
+----------------------------------------------------------------------
+
+Main Drop Loop:
+  Start: 3:35.39
+  End:   3:46.94
+  Duracion: 11.5s (8 bars)
+
+Breakdown Loop:
+  Start: 1:03.86
+  End:   1:10.01
+  Duracion: 6.2s (4 bars)
+
+Second Drop Loop:
+  Start: 3:10.78
+  End:   3:23.09
+  Duracion: 12.3s (8 bars)
+
+
+======================================================================
+INSTRUCCIONES PARA MARCAR MANUALMENTE:
+======================================================================
+
+1. Abre el track en Rekordbox
+2. Reproduce y pausa en los tiempos indicados
+3. Presiona Shift + numero (1-8) para marcar hot cue
+4. Click derecho en el hot cue para cambiar nombre y color
+
+Colores recomendados:
+  - Intro: Rojo
+  - Drops: Verde
+  - Breakdown: Morado
+  - Outro: Naranja
+

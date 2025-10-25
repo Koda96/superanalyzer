@@ -1,0 +1,44 @@
+USO SIMPLE:
+
+1. ANALIZAR Y EXPORTAR A REKORDBOX:
+
+   Arrastra tu FLAC sobre: QUICK_START_REKORDBOX.bat
+   
+   O desde terminal:
+   python analyze_for_rekordbox.py "C:\ruta\a\tu\track.flac"
+   python analyze_for_rekordbox.py "C:\carpeta\completa"
+
+2. IMPORTAR EN REKORDBOX:
+
+   Abre Rekordbox
+   File -> Import -> rekordbox xml
+   Selecciona el archivo .rekordbox.xml generado
+
+3. LISTO - tus hot cues estan ahi
+
+---
+
+COMANDOS:
+
+Analizar 1 track:
+   python analyze_for_rekordbox.py "track.flac"
+
+Analizar carpeta:
+   python analyze_for_rekordbox.py "C:\Music"
+
+Analizar con subcarpetas:
+   python analyze_for_rekordbox.py "C:\Music" --recursive
+
+Solo analisis (sin Rekordbox):
+   python flac_analyzer.py "track.flac"
+
+---
+
+CONFIGURAR (opcional):
+
+Edita config.py para ajustar:
+   - BPM_START (BPM tipico de tus tracks)
+   - DROP_ENERGY_THRESHOLD (sensibilidad de drops)
+   - LOOP_LENGTH_DROP (longitud de loops)
+
+

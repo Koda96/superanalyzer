@@ -1,0 +1,81 @@
+SUPERANALYZER - SHRANZ/HARD TECHNO ULTRA-FINO
+==============================================
+Sistema de analisis visual con COLORES en Windows
+
+COMO USAR - PLUG & PLAY:
+========================
+
+1. ARRASTRA tu archivo FLAC sobre: QUICK_START_REKORDBOX.bat
+
+2. MIRA el analisis en COLORES (20-45 seg - analisis profundo)
+   - Verde = OK, Exito
+   - Amarillo = Info, Advertencias  
+   - Cyan = Etapas del proceso
+   - Magenta = Pasos numerados
+   - Barras visuales de confianza: [##########......] 50%
+
+3. REVISA la carpeta "analyzed_tracks/"
+   - Todos los archivos se guardan ahi
+   - .analysis.json = datos completos
+   - .rekordbox.xml = para importar
+   - .rekordbox_tiempos.txt = tiempos legibles
+
+4. ABRE el archivo .rekordbox_tiempos.txt
+   - Muestra todos los hot cues con SCORE DE CONFIANZA
+   - Barras visuales de confianza: [██████████] 95%
+   - Descripcion de cada momento
+
+5. IMPORTA en Rekordbox:
+   File -> Import -> rekordbox xml
+   Selecciona el .rekordbox.xml de "analyzed_tracks/"
+
+6. LISTO - hot cues ultra-precisos con scoring
+
+ANALISIS ULTRA-FINO:
+===================
+- Separacion de frecuencias: sub-bass, kick, bass, mids, highs
+- Deteccion de kicks distorsionados (tipico SHRANZ)
+- Analisis armonico (tonnetz, chroma)
+- Deteccion de groove pockets (hipnotico SHRANZ)
+- Vocales: aislados, con kick, atmosfericos
+- Drops: Hard Drop, Main Drop, Energy Drop, Groove Drop
+- Score de confianza para cada hot cue (55%-98%)
+
+DROPS CLASIFICADOS:
+==================
+- Hard Drop: Kicks brutales >0.75, energia maxima
+- Main Drop: Drop principal, energia perfecta
+- Energy Drop: Bueno para transiciones
+- Groove Drop: Suave pero efectivo
+
+VOCALES DETECTADOS:
+==================
+- Vocal Break: A capella (perfecto para mix in/out)
+- Vocal Hook: Con kick detras (energia vocal)
+- Atmos Vocal: Atmosferico/background
+
+NOTA: El score de confianza te ayuda a priorizar.
+      Cues con >85% son altamente confiables.
+      Cues con 60-85% pueden necesitar revision.
+
+
+O DESDE TERMINAL:
+================
+
+python analyze_for_rekordbox.py "tu_track.flac"
+
+
+CARPETA COMPLETA:
+================
+
+python analyze_for_rekordbox.py "C:\Music\HardTechno"
+python analyze_for_rekordbox.py "C:\Music" --recursive
+
+
+CONFIGURAR (opcional):
+=====================
+
+Edita config.py para cambiar:
+- BPM_START (tu BPM tipico)
+- DROP_ENERGY_THRESHOLD (mas bajo = mas sensible)
+
